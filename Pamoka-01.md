@@ -2,7 +2,7 @@
 
 Python - programavimo kalba, dažnai naudojama kurti svetainėms(backendui), bendro pobūdžio programinei įrangai, užduotims automatizuoti ir duomenų analizei atlikti. Python yra _bendrosios paskirties kalba_, t. y. su ja galima kurti įvairias programas ir ji nėra _specializuota_ kokiems nors konkretiems uždaviniams spręsti.
 
-Python yra dinamiškai tipizuota ( `dynamically typed` ) kalba. Ką tai reiškia? _Priskirdami reikšmę kintamajam Python programoje neturime deklaruoti kintamojo tipo_. Kitose kalbose, pavyzdžiui, C, C++, Java ir kt., prieš priskiriant kintamiesiems reikšmes, jų tipai yra griežtai yra deklaruojami.
+Python yra dinamiškai tipizuota ( `dynamically typed` ) kalba. Ką tai reiškia? _Priskirdami reikšmę kintamajam Python programoje neturime deklaruoti kintamojo tipo_. Kitose kalbose, pavyzdžiui, C, C++, Java ir kt., prieš priskiriant kintamiesiems reikšmes, jų tipai yra griežtai yra deklaruojami išanksto.
 
 Python kalboje nekyla jokių problemų, net jei nedeklaruojame kintamojo tipo. Jis pats parenka kintamojo rūšį programos vykdymo metu. Taigi Python yra dinamišką tipizavimą naudojanti kalba.
 
