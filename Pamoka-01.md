@@ -48,7 +48,7 @@ Python turi daugybę įrankių, kuriais jau galite naudotis. Šiandien apžvelgs
 | ** | Eksponentija | x ** y |
 | // | Padalijimas iš apačios | x // y |
 
-Išbandykime juos:
+Išbandykime juos(naudodami PyCharm arba Idle):
 
 ```python
 10 + 10
