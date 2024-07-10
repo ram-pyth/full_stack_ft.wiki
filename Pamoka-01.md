@@ -71,8 +71,8 @@ Išbandykime juos:
 # Output : 5
 ```
 
-## Pratimai:
-🧠 
+## 🧠 Pratimai:
+
 * Išbandykite visas  operacijas patys.
 * Įsitikinkite, kad esate įsidiegę IDE.
 
