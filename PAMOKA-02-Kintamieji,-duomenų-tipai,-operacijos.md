@@ -245,6 +245,7 @@ Metodai tai yra funkcijos priklausančios tik tam tikriems duomenų tipams. Stri
     ```
 
 #### f-string
+1. **F-stringai**:
 F-stringai Pythone yra specialia sintakse sudaromi `str` tipo tekstiniai duomenys, ši priemonė leidžia formatuoti tekstą lengvai ir patogiai. Duomenys prijungiami naudojant `{}` kaip žymę kintamiesiems.
     ```python
     # f-stringai formatuoti stringai, galintys priimti į
