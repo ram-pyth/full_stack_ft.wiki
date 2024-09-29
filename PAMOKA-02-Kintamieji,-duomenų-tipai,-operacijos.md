@@ -246,14 +246,14 @@ Metodai tai yra funkcijos priklausančios tik tam tikriems duomenų tipams. Stri
 
 #### f-string
 F-stringai Pythone yra specialia sintakse sudaromi `str` tipo tekstiniai duomenys, ši priemonė leidžia formatuoti tekstą lengvai ir patogiai. Duomenys prijungiami naudojant `{}` kaip žymę kintamiesiems.
-```
-# f-stringai formatuoti stringai, galintys priimti į
-# stringą bet kokius duomenis
-month = "sausis"
-day = 31
-ftext = f"Mėnesis yra {month}, diena {day}d."
-print(ftext)  # Mėnesis yra sausis, diena 31d.
-ftext = f"Mėnesis yra {month}, diena {day - 1}d."
-print(ftext)  # Mėnesis yra sausis, diena 30d.
-```
+    ```python
+    # f-stringai formatuoti stringai, galintys priimti į
+    # stringą bet kokius duomenis
+    month = "sausis"
+    day = 31
+    ftext = f"Mėnesis yra {month}, diena {day}d."
+    print(ftext)  # Mėnesis yra sausis, diena 31d.
+    ftext = f"Mėnesis yra {month}, diena {day - 1}d."
+    print(ftext)  # Mėnesis yra sausis, diena 30d.
+    ```
 Šis konspektas padės suprasti pagrindines Python operacijas su skaičiais ir tekstu bei jų naudojimo būdus.
