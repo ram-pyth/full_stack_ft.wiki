@@ -103,9 +103,9 @@ Funkcija `range` grąžina nurodytą skaičių diapazoną, kuris dažniausiai na
       ```python
       listas = ['A', 123, True]
       for elem in listas:
-          if type(elem) == str:
+          if type(elem) is str:
               print(elem.upper())  # Didžiosiomis raidėmis
-          elif type(elem) == int:
+          elif type(elem) is int:
               print(elem * 10)  # Dauginama iš 10
       ```
 
