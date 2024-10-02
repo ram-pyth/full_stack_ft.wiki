@@ -1,7 +1,3 @@
-Čia pateikiu integruotų funkcijų santrauką, apibendrindamas kiekvieno failo turinį kartu su savo įžvalgomis:
-
----
-
 ### Python integruotos funkcijos: Pagrindai
 
 Python siūlo daug integruotų funkcijų, kurios palengvina įvairias operacijas su duomenimis, jų apdorojimą, spausdinimą, įvedimą ir kt. Šios funkcijos leidžia atlikti dažniausiai naudojamas užduotis be papildomų bibliotekų. Dažnai naudojamos funkcijos:
