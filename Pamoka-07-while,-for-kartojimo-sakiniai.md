@@ -22,8 +22,6 @@ for <elementas> in <objektas>:
 - `for` ciklas iteruoja per kiekvieną elementą objekto viduje, kol elementų nebelieka.
 - Galima naudoti kartu su komandomis `break` ir `continue`, norint praleisti iteraciją arba nutraukti ciklą.
 
-Štai atnaujintas tekstas be failų pavadinimų ir su pašalintu „Tema:“ prefiksu iš antraščių:
-
 ---
 
 #### **Paprastas `while` ciklas**
