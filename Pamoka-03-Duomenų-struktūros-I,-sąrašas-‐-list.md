@@ -93,26 +93,25 @@ menesiai = ['sausis', 'vasaris', 'kovas', 'balandis']
 # kintamojo pavadinimą, kuris bus automatiškai
 # sukurtas saugoti iteruojamiems elementams
 for elem in menesiai:
-    print(elem, "mėn.")
-    print(elem.upper())
-    print("*****")
+    print(elem, "mėn.")  # sausis mėn., ..
+    print(elem.upper())  # SAUSIS, ..
+    print("*****")  # *****, ..
 
 print("---------------")
 
 skaiciai = [10, 7, 50, 111]
 
 for elem in skaiciai:
-    print(elem * 100)
+    print(elem * 100)  # 1000, .., 11100
 
 print("---------------")
 
 # sumavimas, kaupimas iteruojant
 suma = 0
 for elem in skaiciai:
-    # suma = suma + elem
-    suma += elem
+    suma += elem  # suma = suma + elem
 
-print(suma)
+print(suma)  # 178
 
 # susumuojam elementus, kiekvieną padaugintą iš 100
 suma = 0
@@ -120,7 +119,7 @@ for elem in skaiciai:
     # suma = suma + elem * 100
     suma += elem * 100
 
-print(suma)
+print(suma)  # 17800
 
 # sumavimas, kaupimas iteruojant, kas antrą skaičių
 suma = 0
@@ -128,7 +127,7 @@ for elem in skaiciai[::2]:
     # suma = suma + elem
     suma += elem
 
-print(suma)
+print(suma)  # 60
 
 ```
 
@@ -140,19 +139,20 @@ skaiciai = [10, 7, 50, 111]
 tuscias = []
 
 # len - listo ilgis, elementų skaičius
-print(len(skaiciai))
-print(len(tuscias))
+print(len(skaiciai))  # 4
+print(len(tuscias))  # 0
 
-print(len("ABC"))  # veikia ir su str tipu
+# veikia ir su str tipu  
+print(len("ABC"))  # 3
 
 # sum - elementų suma
-print(sum(skaiciai))
+print(sum(skaiciai))  # 178
 
 # max - didžiausias skaičius
-print(max(skaiciai))
+print(max(skaiciai))  # 111
 
 # min - mažiausias skaičius
-print(min(skaiciai))
+print(min(skaiciai))  # 7
 
 ```
 
@@ -165,8 +165,8 @@ Sąrašai indeksuojami analogiškai kaip `str` tipas ir yra galimi tie patys vei
 months = ['sausis', 'vasaris', 'kovas', 'balandis', 'gegužė', 'birželis']
 
 # indeksavimas
-print(months[0])
-print(months[-1])
+print(months[0])  # sausis
+print(months[-1])  # birželis
 
 # sliceinimas
 print(months[1:4])  # ['vasaris', 'kovas', 'balandis']
@@ -183,12 +183,12 @@ print(months[::-2])  # atvirkščiai kas antrą - ['birželis', 'balandis', 'vas
 # gavę stringą pagal indeksą liste, papildomai indeksuojam stringą,
 # ištraukiam iš stringo 1 indeksu esantį simbolį
 print(
-    months[0][1]
+    months[0][1]  # a
 )
 
 # suvykdom stringui vieną iš stringų metodų
 print(
-    months[1].upper()
+    months[1].upper()  # VASARIS
 )
 
 ```
@@ -203,16 +203,16 @@ Tuple savybės:
 
 months = ('sausis', 'vasaris', 'kovas', 'balandis', 'gegužė', 'birželis', 'sausis')
 
-print(type(months))
+print(type(months))  # <class 'tuple'>
 
 for elem in months:
-    print(elem)
+    print(elem)  # sausis, ..
 
 # galim indeksuoti
-print(months[0])
+print(months[0])  # sausis
 
 # slice
-print(months[1:])
+print(months[1:])  # ('vasaris', 'kovas', 'balandis', 'gegužė', 'birželis', 'sausis')
 
 # keitimo operacijos neįmanomos (CRASH)
 # del months[0]
@@ -227,7 +227,7 @@ print(months.count("sausis"))  # 2
 
 # papildom tuplą perrašydami orginalą
 months = months + ("lapkritis", "gruodis")
-print(months)
+print(months)  # ('sausis', 'vasaris', 'kovas', 'balandis', 'gegužė', 'birželis', 'sausis', 'lapkritis', 'gruodis')
 ```
 
 #### Sąrašai sąrašuose
@@ -250,16 +250,16 @@ print(darbuotojai[0][1].upper())  # PROGRAMUOTOJAS
 
 # printinam po 1 vidinį pilną listą
 for listas in darbuotojai:
-    print(listas)
+    print(listas)  # ['Valdas', 'programuotojas', 2000], ..
 
 # printinam atskirus elementus iš kiekvieno vidinio listo
 # imdami per indeksą
 for listas in darbuotojai:
-    print(listas[0], listas[2])
+    print(listas[0], listas[2])  # Valdas programuotojas, ..
 
 # python priimta yra išardyti listus for eilutėje
 for vardas, pareigos, atlyginimas in darbuotojai:
-    print(atlyginimas, vardas, pareigos)
+    print(atlyginimas, vardas, pareigos)  # Valdas 2000 programuotojas
 
 # susumuojam atlyginimus
 # variantas 1
@@ -267,7 +267,7 @@ suma = 0
 for vardas, pareigos, atlyginimas in darbuotojai:
     suma += atlyginimas
 
-print(suma)
+print(suma)  # 9300
 
 # variantas 2
 atlyginimai = []  # tuščias listas, sukaupti visiems atlyginimams
@@ -282,12 +282,10 @@ pozicijos = []
 for vardas, pareigos, atlyginimas in darbuotojai:
     pozicijos.append(pareigos)
 
-print(pozicijos)
-print("Programuotojų skaičius yra", pozicijos.count("programuotojas"))
+print(pozicijos)  # ['programuotojas', 'direktorius', 'vadybininkas', 'programuotojas']
+print("Programuotojų skaičius yra", pozicijos.count("programuotojas"))  # Programuotojų skaičius yra 2
 
 # TODO perdaryti, kad atlyginimų fondas ir programuotojai būtų suskaičiuoti naudojant 1 for ciklą
-
-print(darbuotojai)
 ```
 
 #### String metodai sąrašams
@@ -297,23 +295,22 @@ Kai kurie `str` metodai sąveikauja su sąrašais:
 
 ```python
 months_str = "sausis vasaris kovas"  # str
-print(months_str)
+print(months_str)  # sausis vasaris kovas
 
 # str metodas .split() - padalina str į listą
 # per nurodytą simbolį
 months_list = months_str.split(" ")
-print(months_list)
+print(months_list)  # ['sausis', 'vasaris', 'kovas']
 
 # months_list = months_str.split("a")
-# print(months_list)
+# print(months_list)  # sausis vasaris kovas
 
 # str metodas .join() - sujungia stringų dalis į vieną stringą
 # naudodamas skirtuką
 
 joined_str = " ".join(months_list)
-print(joined_str)
+print(joined_str)  # sausis vasaris kovas
 
 joined_str = "---".join(months_list)
-print(joined_str)
-
+print(joined_str)  # sausis---vasaris---kovas
 ```
