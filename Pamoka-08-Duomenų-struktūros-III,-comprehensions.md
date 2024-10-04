@@ -27,19 +27,19 @@ Pirmasis kodo fragmentas parodo, kaip paprastas `for` ciklas naudojamas sąrašu
 ---
 
 #### **Operacijų atlikimas naudojant list comprehension**
-Šis fragmentas moko, kaip naudoti `list comprehension`, kad būtų atliekamos įvairios operacijos su sąrašo elementais, pvz., skaičių dauginimas arba kvadratų ir kubų skaičiavimas.
+Šis fragmentas moko, kaip naudoti `list comprehension`, kad būtų atliekamos įvairios operacijos su sąrašo elementais, pvz., skaičių dauginimas arba kvadratų skaičiavimas.
 
 ```python
 # visi seno listo skaičiai sudauginami iš 9
 kaupiklis3 = [elem * 9 for elem in duomenu_listas]
 print(kaupiklis3)
 
-# visi seno listo skaičiai padalinti iš 100
-kaupiklis4 = [elem / 100 for elem in duomenu_listas]
+# visi seno listo skaičiai pakelti kvadratu
+kaupiklis4 = [elem ** 2 for elem in duomenu_listas]
 ```
 
 **Apibendrinimas:**  
-Šiame fragmente parodoma, kaip `list comprehension` gali būti naudojamas norint atlikti skaičiavimus su kiekvienu sąrašo elementu. Pvz., visi sąrašo skaičiai gali būti padauginami arba padalinti iš tam tikros reikšmės.
+Šiame fragmente parodoma, kaip `list comprehension` gali būti naudojamas norint atlikti skaičiavimus su kiekvienu sąrašo elementu. Pvz., visi sąrašo skaičiai gali būti padauginami arba keliami kvadratu.
 
 ---
 
