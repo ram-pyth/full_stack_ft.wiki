@@ -259,7 +259,7 @@ for listas in darbuotojai:
 
 # python priimta yra išardyti listus for eilutėje
 for vardas, pareigos, atlyginimas in darbuotojai:
-    print(atlyginimas, vardas, pareigos)  # Valdas 2000 programuotojas
+    print(atlyginimas, vardas, pareigos)  # Valdas 2000 programuotojas, ..
 
 # susumuojam atlyginimus
 # variantas 1
