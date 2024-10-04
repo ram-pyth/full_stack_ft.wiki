@@ -181,12 +181,17 @@ Metodai tai yra funkcijos priklausančios tik tam tikriems duomenų tipams. Stri
 
     ```python
     text = "hello world"
-    print(text)
+    print(text)  # hello world
 
     # Konvertavimas į didžiąsias raides
-    print(text.upper())
+    print(text.upper())  # HELLO WORLD
+
+    # Originalus text išliks nepakitęs
+    print(text)  # hello world
+
+    # Išsaugom teksto pakeitimo rezultatą į kitą kintamąjį
     text_u = text.upper()
-    print(text_u)
+    print(text_u)  # HELLO WORLD
     ```
 
 2. **Simbolių Pasikartojimų Skaičiavimas**:
