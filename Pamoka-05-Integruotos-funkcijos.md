@@ -58,7 +58,7 @@ Funkcija `range` grąžina nurodytą skaičių diapazoną, kuris dažniausiai na
     - Pavyzdys:
       ```python
       for skaicius in range(5):
-          print(skaicius)
+          print(skaicius)  # 0, ..
       ```
 
 2. **Praktiniai panaudojimai:**
@@ -66,7 +66,7 @@ Funkcija `range` grąžina nurodytą skaičių diapazoną, kuris dažniausiai na
     - Pavyzdys su ciklu:
       ```python
       for skaicius in range(5):
-          print(skaicius ** 2)  # Skaičiaus kvadratas
+          print(skaicius ** 2)  # 0, 1, 4, ..
       ```
 
 **Apibendrinimas:** `range` yra galinga funkcija, naudojama ne tik iteracijoms, bet ir skaičiavimams bei kodo struktūrų kartojimui, o tai ypač naudinga kuriant kilpas su valdomais ciklais.
@@ -101,12 +101,12 @@ Funkcija `range` grąžina nurodytą skaičių diapazoną, kuris dažniausiai na
 1. **Tipų tikrinimas:**
     - Pavyzdys:
       ```python
-      listas = ['A', 123, True]
+      listas = ['abc', 123, True]
       for elem in listas:
           if type(elem) is str:
-              print(elem.upper())  # Didžiosiomis raidėmis
+              print(elem.upper())  # ABC
           elif type(elem) is int:
-              print(elem * 10)  # Dauginama iš 10
+              print(elem * 10)  # 1230
       ```
 
 **Apibendrinimas:** Tipų patikra padeda užtikrinti, kad duomenys būtų tinkamai apdorojami pagal jų tipą. Naudinga rašant sąlygas ar ciklus, kai reikia tikrinti ir skirtingai tvarkyti skirtingus duomenų tipus.
@@ -119,7 +119,7 @@ Funkcija `range` grąžina nurodytą skaičių diapazoną, kuris dažniausiai na
     - Pavyzdys:
       ```python
       x = 1.123456789
-      res = round(x, 3)  # Grąžins 1.123
+      res = round(x, 5)  # Grąžins 1.12346
       ```
 
 2. **`sorted`** – rikiuoja duomenis didėjimo arba mažėjimo tvarka.
@@ -136,6 +136,7 @@ Funkcija `range` grąžina nurodytą skaičių diapazoną, kuris dažniausiai na
       locale.setlocale(locale.LC_ALL, 'lt_LT')
       list_lt = ["Žemė", "Ąžuolas", "Vilnius"]
       res = sorted(list_lt, key=locale.strxfrm)
+      print(res)  # ['Ąžuolas', 'Vilnius', 'Žemė']
       ```
 
 **Apibendrinimas:** `round` ir `sorted` yra labai naudingos funkcijos, leidžiančios lengvai apvalinti skaičius ir rikiuoti sąrašus. Ypatingai svarbu atkreipti dėmesį į kalbines subtilybes, kai rikiuojami tekstai su specifiniais simboliais, pvz., lietuviškais rašmenimis.
