@@ -225,9 +225,7 @@ Metodai tai yra funkcijos priklausančios tik tam tikriems duomenų tipams. Stri
 
     ```python
     # Pakeitimas kitais simboliais
-    text_w =
-
- text.replace("l", "w")
+    text_w = text.replace("l", "w")
     print(text_w)  # hewwo worwd
     text_w = text_w.replace("w", "")
     print(text_w)  # heo ord
