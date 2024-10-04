@@ -14,11 +14,11 @@ duomenu_listas = [1, 10, 2, 20, 3, 30, 4, 40]
 for elem in duomenu_listas:
     kaupiklis.append(elem)
 
-print(kaupiklis)
+print(kaupiklis)  # [1, 10, 2, 20, 3, 30, 4, 40]
 
 # tas pats rezultatas, naudojant list comprehension
 kaupiklis2 = [elem for elem in duomenu_listas]
-print(kaupiklis2)
+print(kaupiklis2)  # [1, 10, 2, 20, 3, 30, 4, 40]
 ```
 
 **Apibendrinimas:**  
@@ -32,10 +32,11 @@ Pirmasis kodo fragmentas parodo, kaip paprastas `for` ciklas naudojamas sąrašu
 ```python
 # visi seno listo skaičiai sudauginami iš 9
 kaupiklis3 = [elem * 9 for elem in duomenu_listas]
-print(kaupiklis3)
+print(kaupiklis3)  # [9, 90, 18, 180, 27, 270, 36, 360]
 
 # visi seno listo skaičiai pakelti kvadratu
 kaupiklis4 = [elem ** 2 for elem in duomenu_listas]
+print(kaupiklis4)  # [1, 100, 4, 400, 9, 900, 16, 1600]
 ```
 
 **Apibendrinimas:**  
@@ -49,11 +50,11 @@ kaupiklis4 = [elem ** 2 for elem in duomenu_listas]
 ```python
 # struktūra [skaicius, skaicius kvadratu]
 kaupiklis5 = [[elem, elem ** 2] for elem in duomenu_listas]
-print(kaupiklis5)
+print(kaupiklis5)  # [[1, 1], [10, 100], [2, 4],.. , [4, 16], [40, 1600]]
 
 # struktūra [skaicius, skaicius kvadratu, skaicius kubu]
 kaupiklis6 = [[elem, elem ** 2, elem ** 3] for elem in duomenu_listas]
-print(kaupiklis6)
+print(kaupiklis6)   # [[1, 1, 1], [10, 100, 1000], [2, 4, 8],.. , [4, 16, 64], [40, 1600, 64000]]
 ```
 
 **Apibendrinimas:**  
@@ -69,7 +70,7 @@ listas = [1, 10, 2, 20, 3, 30, 4, 40, 99]
 
 # išfiltruojam, kad gautume elementus tik mažesnius už 10
 res = [elem for elem in listas if elem < 10]
-print(res)
+print(res)  # [1, 2, 3, 4]
 ```
 
 **Apibendrinimas:**  
@@ -85,11 +86,8 @@ raides = ['A', 'B', 'C']
 skaiciai = ['1', '2', '3', '4']
 
 res = [raid + sk for raid in raides for sk in skaiciai]
-print(res)
+print(res)  # ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'B4', 'C1', 'C2', 'C3', 'C4']
 
-# su sutrumpintu if sakiniu
-res = [elem if elem % 2 == 0 else "nelyginis" for elem in listas]
-print(res)
 ```
 
 **Apibendrinimas:**  
@@ -101,17 +99,19 @@ print(res)
 Šis fragmentas moko, kaip naudoti comprehension su kitomis struktūromis, tokiomis kaip tuplės, žodynai ir aibės.
 
 ```python
+listas = [0, 0, 5, 2, 3, 3, 3]
+
 # tuple comprehension
 tuple_res = tuple(elem for elem in listas)
-print(tuple_res)
+print(tuple_res)  # (0, 0, 5, 2, 3, 3, 3)
 
 # dict comprehension
 dict_res = {elem: elem ** 2 for elem in listas}
-print(dict_res)
+print(dict_res)  # {0: 0, 5: 25, 2: 4, 3: 9}
 
 # set comprehension
 set_res = {elem for elem in listas}
-print(set_res)
+print(set_res)  # {0, 2, 3, 5}
 ```
 
 **Apibendrinimas:**  
