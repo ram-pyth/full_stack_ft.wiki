@@ -150,5 +150,3 @@ res = add("10", 10)  # bus rodomas įspėjimas
 Type hints naudojimas nurodo funkcijos argumentų ir grąžinamų duomenų tipus, padedant programuotojams aiškiau suprasti, kokie duomenys turėtų būti perduodami funkcijoms ir kokio tipo rezultatai bus grąžinami.
 
 ---
-
-Ši paskaita aprėpia pagrindinius funkcijų aspektus: jų kūrimą, naudojimą su argumentais ir return, loginiais jungikliais, docstringais ir anotacijomis. Ar norėtum pridėti papildomų detalių ar išplėsti tam tikrus aspektus?
