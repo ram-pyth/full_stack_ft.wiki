@@ -95,7 +95,7 @@ print(res)  # [30, 33, 150]
 ---
 
 Šioje paskaitos dalyje nagrinėjome `*args` naudojimo galimybes, įskaitant jo kombinavimą su kitais argumentų tipais ir jų lankstumą perduodant įvairų argumentų kiekį į funkcijas.
----
+
 ---
 #### **1. Įvadas į `**kwargs`**
 `**kwargs` naudojamas funkcijose, kai norima priimti iš anksto nežinomą kiekį vardinių argumentų (keyword arguments). Vardiniai argumentai paverčiami į žodyną (dict), kur raktai yra argumentų pavadinimai, o reikšmės – perduotos reikšmės. Tai suteikia didelį lankstumą priimant ir apdorojant funkcijas su įvairiais keyword argumentais.
