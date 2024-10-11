@@ -14,6 +14,8 @@ Objektiniame programavime klasė yra šablonas, pagal kurį kuriami objektai (in
 ```python
 class House:
     country = "LT"
+
+print(House.country)  # LT
 ```
 
 **Apibendrinimas:**  
@@ -26,6 +28,9 @@ class House:
 Konstruktorius `__init__` yra specialus metodas, kuris automatiškai iškviečiamas, kai kuriama nauja klasės instancija. Šiame konstruktoriuje apibrėžiami specifiniai laukeliai, kurie bus priskiriami kiekvienai klasei atskirai.
 
 ```python
+class House:
+    country = "LT"
+
     def __init__(self, price, year):
         self.price = price
         self.year = year
