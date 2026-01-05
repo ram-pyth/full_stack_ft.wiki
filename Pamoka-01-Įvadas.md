@@ -9,9 +9,9 @@ Python kalboje nekyla jokių problemų, net jei nedeklaruojame kintamojo tipo. J
 
 ## ⬇️ Atsisiųsti Python
 
-https://www.python.org/downloads/release/python-31011/
+https://www.python.org/ftp/python/3.12.9/python-3.12.9-amd64.exe
 
-❗ Šiame kurse bus naudojama **3.10** "Phyton" versija. 
+❗ Šiame kurse bus naudojama **3.12** "Phyton" versija. 
 
 ## ⬇️ Atsisiųsti PyCharm Community edition
 
@@ -45,8 +45,8 @@ Python turi daugybę įrankių, kuriais jau galite naudotis. Šiandien apžvelgs
 | * | Daugyba | x * y |
 | / | Dalybos | x / y |
 | % | Modulis | x % y |
-| ** | Eksponentija | x ** y |
-| // | Padalijimas iš apačios | x // y |
+| ** | Kėlimas laipsniu| x ** y |
+| // | Dalyba iki sveiko skaičiaus | x // y |
 
 Išbandykime juos(naudodami PyCharm arba Idle):
 
